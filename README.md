@@ -43,5 +43,6 @@ DNS: Domain Name System
 Dia 18 - Criando módulo "database.js"
 inicializacao: docker compose -f infra/compose.yaml up -d
 finalizacao: docker compose -f infra/compose.yaml down
+visualização: docker ps --all
 
 Dia 19
